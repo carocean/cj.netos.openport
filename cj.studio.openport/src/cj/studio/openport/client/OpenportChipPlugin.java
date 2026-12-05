@@ -55,7 +55,7 @@ public class OpenportChipPlugin implements IChipPlugin {
             oc.remoteOpenportsUrl = remoteOpenportsUrl;
             oc.token = token;
             map.put(openportInterface, oc);
-            CJSystem.logging().info(String.format("\t\topenportInterface=%s remoteOpenportsUrl=%s token=%s", openportInterface, remoteOpenportsUrl, token));
+            CJSystem.logging().info(String.format("\t\topenportInterface=%s", openportInterface));
         }
     }
 
